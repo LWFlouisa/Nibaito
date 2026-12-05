@@ -3,6 +3,8 @@ To understand the origins of this scripting language, this is part of a larger g
 
 [Awasunu Originale](https://github.com/LWFlouisa/AwasunuOriginale)
 
+<b>Important</b> Do not make changes to this repository based on Wikipedia.
+
 ## Game Using Some Concepts
 This is my stealth game project, although I'm still in the process of bringing back certain features.
 
