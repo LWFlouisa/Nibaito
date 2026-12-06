@@ -14,3 +14,10 @@ This is my stealth game project, although I'm still in the process of bringing b
 This eventually morphed into this project. This is part of the research Nibaito came out of.
 
 [Awasunu](https://github.com/LWFlouisa/AwasunuExtended)
+
+## Bonjour Sadako
+Say good morning to Sadako.
+
+~~~
+(mpx bonjour_sadako 6 be jne do sfa de ko)
+~~~
