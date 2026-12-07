@@ -3,6 +3,8 @@ Recent changes have turned Github in a hostile working environment for Independa
 
 ## Hard Requirements ( Zero Tolerance )
 
+Users that continue to refer to this as an LLM when I already explained that it's not when me permanently banned from interacting with this repo.
+
 Do Not Assume because we met before that you have permission to change or alter my software if you're not part of my open source team. Or change features without consulting me.
 
 <b><i>Contribution</i></b> Do not make changes unless I have personally vouched for you. Anyone doing this will be banned from this repository. This includes unauthorized changes to code of conduct, which is not a valid contribution.
