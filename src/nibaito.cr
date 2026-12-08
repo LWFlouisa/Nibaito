@@ -155,17 +155,6 @@ class MatrixTypes
 
   dmatrice self.level_three(a, b, c), [[[a, a, a], [a, a, b], [a, a, c]], [[b, b, a], [b, b, b], [b, b, c]], [[c, c, a], [c, c, b], [c, c, c]]]
   dmatrice self.level_three_negative(a, b, c), [[[[a, a], [a, a], [a, a]], [[a, a], [a, a], [a, b]], [[c, a], [b, a], [a, c]]], [[[b, b], [b, b], [b, a]], [[b, b], [b, b], [b, b]], [[c, b], [b, b], [a, c]]], [[[c, c], [c, c], [c, a]], [[c, c], [c, c], [c, b]], [[c, c], [b, c], [a, c]]]]
-
-  dmatrice self.level_six(a, b, c, d, e, f), [[[[a, a, a, a, a, a], [a, a, a, a, a, e], [a, a, a, a, a, b], [a, a, a, a, a, d], [a, a, a, a, a, f], [a, a, a, a, a, c]], [[e, e, e, e, e, a], [e, e, e, e, e, e], [e, e, e, e, e, b], [e, e, e, e, e, d], [e, e, e, e, e, f], [e, e, e, e, e, c]], [[b, b, b, b, b, a], [b, b, b, b, b, e], [b, b, b, b, b, b], [b, b, b, b, b, d], [b, b, b, b, b, f], [b, b, b, b, b, c]], [[d, d, d, d, d, a], [d, d, d, d, d, e], [d, d, d, d, d, b], [d, d, d, d, d, d], [d, d, d, d, d, f], [d, d, d, d, d, c]], [[f, f, f, f, f, a], [f, f, f, f, f, e], [f, f, f, f, f, b], [f, f, f, f, f, d], [f, f, f, f, f, f], [f, f, f, f, f, c]], [[c, c, c, c, c, a], [c, c, c, c, c, e], [c, c, c, c, c, b], [c, c, c, c, c, d], [c, c, c, c, c, f], [c, c, c, c, c, c]]]]
-
-  dmatrice self.level_eg(a1, a2, b1, b2, c1, c2, d1, d2, e1, e2, f1, f2), [[ [ a1, e1, b1, d1, f1, c1 ], [ e1, b1, d1, f1, c1, a1 ], [ b1, d1, f1, c1, a1, e1 ], [ d1, f1, c1, a1, e1, b1 ], [ f1, c1, a1, b1, d1, e1 ], [ c1, a1, e1, b1, d1, f1 ], ], [ [ a2, e2, b2, d2, f2, c2 ], [ e2, b2, d2, f2, c2, a2 ], [ b2, d2, f2, c2, a2, e2 ], [ d2, f2, c2, a2, e2, b2 ], [ f2, c2, a2, b2, d2, e2 ], [ c2, a2, e2, b2, d2, f2 ], ]]
-
-  ## Specialized Models
-  dmatrice self.nuitmarcheuse(n, i, g, h, t, w, a, l, k, e, r, b, c, d, f, j, m, o, p, q, s, u, v), [[[n, i, g], [e, r, a], [j, k, m], [h, t, w], [b, c, d], [o, p, q], [a, l, k], [e, f, g], [s, u, v]], [[j, k, m], [n, i, g], [e, r, a], [o, p, q], [h, t, w], [b, c, d], [s, u, v], [a, l, k], [e, f, g]], [[e, r, a], [j, k, m], [n, i, g], [b, c, d], [o, p, q], [h, t, w], [e, f, g], [s, u, v], [a, l, k]]]
-
-  dmatrice self.marcheuse_de_jour(d, a, y, w, l, k, e, r, b, c, f, g, h, i, j, m, n, o, p, q, s, t, u, v, x), [[[d, a, y], [c, f, g], [p, q, s], [w, l, k], [h, i, j], [t, u, v], [e, r, b], [m, n, o], [w, x, y]], [[p, q, s], [d, a, y], [c, f, g], [t, u, v], [w, l, k], [h, i, j], [w, x, y], [e, r, b], [m, n, o]], [[c, f, g], [p, q, s], [d, a, y], [h, i, j], [t, u, v], [w, l, k], [m, n, o], [w, x, y], [e, r, b]]]
-
-  dmatrice self.devesfukyana(d, e, v, s, f, u, k, y, a, n, b, c, g, h, i, j, m, o, p, q, t, w, x, z), [[[ d, e, v ], [ n, b, c ], [ o, pu, q ], [ s, f, u ], [ g, h, i ], [ t,  w, x ], [ k, y, a ], [ j, l, m ], [ z,  d, e ]], [[ o, pu, q ], [ d, e, v ], [ n, b, c ], [ t,  w, x ], [ s, f, u ], [ g, h, i ], [ z,  d, e ], [ k, y, a ], [ j, l, m ]], [ [ n, b, c ], [ o, pu, q ], [ d, e, v ], [ g, h, i ], [ t,  w, x ], [ s, f, u ], [ j, l, m ], [ z,  d, e ], [ k, y, a ]]]
 end
 
 class SelectorTypes
@@ -767,184 +756,6 @@ class LesMonofides
   end
 end
 
-class LunarCalender
-  ## Loans Words
-  # Cochon Au Homard - French version of Lobsterpig.
-  # Robusuta Buta    - Japanese version of Lobsterpig.
-
-  ## Standard Beasts
-  # Standard enemies the mad scientist will face on her journeys.
-
-  ### Sea Creatures
-  # The spirits of pirates whom reincarnated as lobster like pig-men.
-
-  # Cochonbuta         - [ Feminine ] La Cousinees De Le Aragnee Cochon, combines boars and lobsters.
-  # Robusuta Au Homard - [ Masculine ] Le Cousines De Le Aragnee Cochon, landlocked version of Cochonbuta.
-
-  ### Wearbears / Bear-Men
-  # Standard form of the bear-man in mythology.
-
-  # Ursinehomme        - [ Masculine ] Male version of wearbears.
-  # ursinefemme        - [ Feminine ] Female version of wearbears.
-
-  ### Kumabatto De Les Ghoules
-  # Bear-bats are the vampiric version of standard wearbears, and considered undead. Can be appeased through offering them protection in their human form, and you can gain rewards for kindness.
-
-  # Kumabatto   - The king of bear-bats.
-  # Ursinepiros - The scientific name for bear-bats.
-
-  ### Other Undead
-  # The Quantumcrufied - Undead creatures whom were once men, that come back as victims of quantum crusafiction.
-
-  ## Lunar Phases
-  def self.new_moon(plev, elev)
-    player_sanity = 10 * plev
-    player_hp     = 10 * plev
-    player_atk    =  2 * plev
-    player_heal   =  2 * plev
-
-    enemy_sanity =  2 * elev
-    enemy_hp     =  2 * elev
-    enemy_atk    = 10 * elev # player gets 5 damage when factoring in healing rate.
-
-    lunar_phase = "Le phase lunaire es Nouvelle Luna."
-    
-    lunar_phase
-  end
-
-  def self.waxing_crescent(plev, elev)
-    player_sanity = 9 * plev
-    player_hp     = 9 * plev
-    player_atk    = 2 * plev
-    player_heal   = 2 * plev
-
-    enemy_sanity = 4 * elev
-    enemy_hp     = 4 * elev
-    enemy_atk    = 8 * elev
-
-    lunar_phase = "Le phase lunaire es Croissant A La Cire."
-  
-    lunar_phase
-  end
-
-  def self.first_quarter(plev, elev)
-    player_sanity = 7 * plev
-    player_hp     = 7 * plev
-    player_atk    = 2 * plev
-    player_heal   = 2 * plev
-
-    enemy_sanity = 6 * elev
-    enemy_hp     = 6 * elev
-    enemy_atk    = 6 * elev
-
-    lunar_phase = "Le phase lunaire es Premier Trimestre."
-
-    lunar_phase
-  end
-
-  def self.waxing_gibbous(plev, elev)
-    player_sanity = 6 * plev
-    player_hp     = 6 * plev
-    player_atk    = 2 * plev
-    player_heal   = 2 * plev
-
-    enemy_sanity  = 8 * elev
-    enemy_hp      = 8 * elev
-    enemy_atk     = 4 * elev
-
-    lunar_phase = "Le phase lunaire es Cire De Gibbous."
-
-    lunar_phase
-  end
-
-  def self.full_moon(plev, elev)
-    player_sanity = 4 * plev
-    player_hp     = 4 * plev
-    player_atk    = 2 * plev
-    player_heal   = 2 * plev
-
-    enemy_sanity = 10 * elev
-    enemy_hp     = 10 * elev
-    enemy_atk    =  2 * elev
-
-    lunar_phase = "Le phase lunaire es Pleine Lune."
-
-    lunar_phase
-  end
-
-  def self.waning_gibbous(plev, elev)
-    player_sanity = 6 * plev
-    player_hp     = 6 * plev
-    player_atk    = 2 * plev
-    player_heal   = 2 * plev
-
-    enemy_sanity = 8 * elev
-    enemy_hp     = 8 * elev
-    enemy_atk    = 4 * elev
-
-    lunar_phase = "Le phase lunaire es Evetement Gibbous."
-
-    lunar_phase
-  end
-
-  def self.last_quarter(plev, elev)
-    player_sanity = 7 * plev
-    player_hp     = 7 * plev
-    player_atk    = 2 * plev
-    player_heal   = 2 * plev
-
-    enemy_sanity = 4 * elev
-    enemy_hp     = 4 * elev
-    enemy_atk    = 6 * elev
-
-    lunar_phase = "Le phase lunaire es Dernier trimestre."
-
-    lunar_phase
-  end
-
-  def self.waning_crescent(plev, elev)
-    player_sanity = 8 * plev
-    player_hp     = 8 * plev
-    player_atk    = 2 * plev
-    player_heal   = 2 * plev
-
-    enemy_sanity = 2 * elev
-    enemy_hp     = 2 * elev
-    enemy_atk    = 8 * elev
-
-    lunar_phase = "Le phase lunaire es Aurfeur."
-
-    lunar_phase
-  end
-
-  def self.lunar_cycle(current_phase, player_level, enemy_level)
-    lunar_phases = [0, 1, 2, 3, 4, 5, 6, 7]
-
-    # The current lunar phase mod 7
-    current_phase  = current_phase % 7
-
-    if    current_phase == lunar_phases[0]
-      BequestCalender::LunarSeason.new_moon(player_level, enemy_level)
-    elsif current_phase == lunar_phases[1]
-      BequestCalender::LunarSeason.waxing_crescent(player_level, enemy_level)
-    elsif current_phase == lunar_phases[2]
-      BequestCalender::LunarSeason.first_quarter(player_level, enemy_level)
-    elsif current_phase == lunar_phases[3]
-      BequestCalender::LunarSeason.waxing_gibbous(player_level, enemy_level)
-    elsif current_phase == lunar_phases[4]
-      BequestCalender::LunarSeason.full_moon(player_level, enemy_level)
-    elsif current_phase == lunar_phases[5]
-      BequestCalender::LunarSeason.waning_gibbous(player_level, enemy_level)
-    elsif current_phase == lunar_phases[6]
-      BequestCalender::LunarSeason.last_quarter(player_level, enemy_level)
-    elsif current_phase == lunar_phases[7]
-      BequestCalender::LunarSeason.waning_crescent(player_level, enemy_level)
-    end
-
-    sleep 2.seconds
-  end
-end
-
 class LegacyDSL
   macro define_method(name, content)
     def {{name}}
@@ -1008,6 +819,65 @@ class LegacyDSL
 
   ### Convert probability to odds
   define_method self.cvo(probability, from_one), LegacyDSL.enclg(LegacyDSL.div(from_one, probability))
+
+  ## Player Mechanics
+  define_method self.plure(player, enemy_name), LegacyDSL.enclg("#{player} has lured #{enemy_name} in their direction.")
+  define_method self.pstun(player, enemy_name), LegacyDSL.enclg("#{player} has stunned #{enemy_name} temporarily.")
+  define_method self.ptrap(player, enemy_name, location), LegacyDSL.enclg("#{player} has trapped #{enemy_name} in #{location}.")
+
+  ## Gribatomaton Mechanics
+  define_method self.plure(gribatoma, enemy_name), LegacyDSL.enclg("#{gribatoma} has lured #{enemy_name} in their direction.")
+  define_method self.pstun(gribatoma, enemy_name), LegacyDSL.enclg("#{gribatoma} has stunned #{enemy_name} temporarily.")
+  define_method self.ptrap(gribatoma, enemy_name, location), LegacyDSL.enclg("#{gribatoma} has trapped #{enemy_name} in #{location}.")
+
+  ## Enemy Mechanics
+  define_method self.plure(enemy_name, player), LegacyDSL.enclg("#{enemy_name} has lured #{player} in their direction.")
+  define_method self.pstun(enemy_name, player), LegacyDSL.enclg("#{enemy_name} has stunned #{player} temporarily.")
+  define_method self.ptrap(enemy_name, player, location), LegacyDSL.enclg("#{enemy_name} has trapped #{player} in #{location}.")
+
+  ## Phoneme Color
+  define_method self.phoneme_color(r, g, b), "\e[38;2;#{r};#{g};#{b}"
+  define_method self.mpxg(string, color),         "#{color}#{string}"
+
+  ## Number Color
+  define_method self.num_color(r, g, b), "\e[38;2;#{r};#{g};#{b}"
+  define_method self.mpxn(string, color),     "#{color}#{string}"
+
+  # Create affichage tete haute
+  def self.cath(symbol, description, offset)
+    probabilities = [
+      [[0.125, 0.125, 0.125],
+       [0.125, 0.125, 0.375],
+       [0.125, 0.125, 0.600]],
+
+      [[0.375, 0.375, 0.125],
+       [0.375, 0.375, 0.375],
+       [0.375, 0.375, 0.600]],
+
+      [[0.600, 0.600, 0.125],
+       [0.600, 0.600, 0.375],
+       [0.600, 0.600, 0.600]],
+    ]
+
+    row_options = [0, 1, 2]
+    col_options = [0, 1, 2]
+    arr_options = [0, 1, 2]
+
+    cur_row = row_options.sample
+    cur_col = col_options.sample
+    cur_arr = arr_options.sample
+
+    current_probability = probabilities[cur_row][cur_col][cur_arr] * offset
+
+    current_information = [symbol, description, current_probability]
+
+    print current_information[0]
+    print " "
+    print current_information[1]
+    print " "
+    print current_information[2]
+    puts
+  end
 end
 
 ######################################################################################
@@ -1319,41 +1189,41 @@ end
 # that don't cover more complex use cases. For now these are grouped into a module   #
 # group for ease of organization.                                                    #
 ######################################################################################
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.encrire(input), print input
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.encrireln(input), puts input
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.encrire(input), print input
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.encrireln(input), puts input
 
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.ne2(first_noun, second_noun), print "Ne #{first_noun} ou #{second_noun}, "
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.mais2(first_noun, second_noun), puts "mais c'est #{third_noun}."
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.ne2(first_noun, second_noun), print "Ne #{first_noun} ou #{second_noun}, "
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.mais2(first_noun, second_noun), puts "mais c'est #{third_noun}."
 
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.cette2(noun, color), LegacyDSL.enc("Cette #{noun} est #{color}. ")
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.maisette2(noun, color), LegacyDSL.enc("Maisette #{noun} est #{color}. ")
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.sinon2(noun, c1, c2, c3), LegacyDSL.enclg("Sinon cette #{noun} n'est #{c1} ou #{c2}, mais c'est #{c3}.")
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.cette2(noun, color), SuccessorDSL.enc("Cette #{noun} est #{color}. ")
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.maisette2(noun, color), SuccessorDSL.enc("Maisette #{noun} est #{color}. ")
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.sinon2(noun, c1, c2, c3), SuccessorDSL.enclg("Sinon cette #{noun} n'est #{c1} ou #{c2}, mais c'est #{c3}.")
 
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.osv2(o, s, v), "(osv #{o} #{s} #{v})"
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.sov2(s, o, v), "(sov #{s} #{o} #{v})"
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.vos2(v, o, s), "(vos #{v} #{o} #{s})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.osv2(o, s, v), "(osv #{o} #{s} #{v})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.sov2(s, o, v), "(sov #{s} #{o} #{v})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.vos2(v, o, s), "(vos #{v} #{o} #{s})"
 
 ## Uncertain Use
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.vso2(v, o, s), "(vso #{v} #{s} #{o})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.vso2(v, o, s), "(vso #{v} #{s} #{o})"
 
 ## Lists
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.liste2(*indices), indices
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.liste2(*indices), indices
 
 ## Specialized Types
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.pgramo2(o, s, v), "(obf #{o}, #{s}, #{v})"
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.ntupeo2(o, s, v), "(obf #{o}, #{s}, #{v})"
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.pgrams2(s, o, v), "(suf #{s}, #{o}, #{v})"
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.ntupes2(s, o, v), "(suf #{s}, #{o}, #{v})"
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.pgramv2(v, o, s), "(vof #{v}, #{o}, #{s})"
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.ntupev2(v, o, s), "(vof #{v}, #{o}, #{s})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.pgramo2(o, s, v), "(obf #{o}, #{s}, #{v})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.ntupeo2(o, s, v), "(obf #{o}, #{s}, #{v})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.pgrams2(s, o, v), "(suf #{s}, #{o}, #{v})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.ntupes2(s, o, v), "(suf #{s}, #{o}, #{v})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.pgramv2(v, o, s), "(vof #{v}, #{o}, #{s})"
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.ntupev2(v, o, s), "(vof #{v}, #{o}, #{s})"
 
 ## Matrice
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.matrice2(a, b, c), [[[a, a, a], [a, a, b], [a, a, c]], [[b, b, a], [b, b, b], [b, b, c]], [[c, c, a], [c, c, b], [c, c, c]]]
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.matrice2(a, b, c), [[[a, a, a], [a, a, b], [a, a, c]], [[b, b, a], [b, b, b], [b, b, c]], [[c, c, a], [c, c, b], [c, c, c]]]
 
 ### Selectors
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.row1_2(a, b, c), [a, b, c].sample
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.col1_2(a, b, c), [a, b, c].sample
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.arr1_2(a, b, c), [a, b, c].sample
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.row1_2(a, b, c), [a, b, c].sample
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.col1_2(a, b, c), [a, b, c].sample
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.arr1_2(a, b, c), [a, b, c].sample
 
 ## Color Science
 #   p1 p2 p3 p4 p5 p6 p7
@@ -1361,56 +1231,56 @@ define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.arr1_2(a, b, 
 # g g1 g2 g3 g4 g5 g6 g7
 # b b1 b2 b3 b4 b5 b6 b7
 
-# define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.color_science(), [[a1, b1, c1, d1, e1, f1, g1, h1, i1], [a2, b2, c2, d2, e2, f2, g2, h2, i2], [a3, b3, c3, d3, e3, f3, g3, h3, i3]]
+# define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.color_science(), [[a1, b1, c1, d1, e1, f1, g1, h1, i1], [a2, b2, c2, d2, e2, f2, g2, h2, i2], [a3, b3, c3, d3, e3, f3, g3, h3, i3]]
 
 ## Color Selectors
-# define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.color_row(a, b, c), [a, b, c].sample
-# define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.color_col(a, b, c, d, e, fu, g, h, i), [a, b, c, d, e, fu, g, h, i].sample
+# define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.color_row(a, b, c), [a, b, c].sample
+# define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.color_col(a, b, c, d, e, fu, g, h, i), [a, b, c, d, e, fu, g, h, i].sample
 
 ## Liminal Selector
-define_module_group NibaitoLanguage, LegacyDSL, PrintingText, self.lim1_2(a, b), [a, b].sample
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingText, self.lim1_2(a, b), [a, b].sample
 
 ## Basic Math
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.add1_2(fn, sn), LegacyDSL.enclg(fn + sn)
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.sub1_2(fn, sn), LegacyDSL.enclg(fn - sn)
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.div1_2(fn, sn), LegacyDSL.enclg(fn / sn)
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.mul1_2(fn, sn), LegacyDSL.enclg(fn * sn)
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.mod1_2(fn, sn), LegacyDSL.enclg(fn % sn)
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.add1_2(fn, sn), SuccessorDSL.enclg(fn + sn)
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.sub1_2(fn, sn), SuccessorDSL.enclg(fn - sn)
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.div1_2(fn, sn), SuccessorDSL.enclg(fn / sn)
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.mul1_2(fn, sn), SuccessorDSL.enclg(fn * sn)
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.mod1_2(fn, sn), SuccessorDSL.enclg(fn % sn)
 
 ## Complex Math
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.expo2(fn, sn), LegacyDSL.enclg(fn ** sn)
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.gcb2(bit_size), LegacyDSL.enclg(bit_size)
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.gcc2(bit_size, channel_count), LegacyDSL.enclg((bit_size ** 2) * channel_count)
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.expo2(fn, sn), SuccessorDSL.enclg(fn ** sn)
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.gcb2(bit_size), SuccessorDSL.enclg(bit_size)
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.gcc2(bit_size, channel_count), SuccessorDSL.enclg((bit_size ** 2) * channel_count)
 
 ### Convert probability to odds
-define_module_group NibaitoLanguage, LegacyDSL, PrintingMaths, self.cvo1(probability, from_one), LegacyDSL.enclg(LegacyDSL.div(from_one, probability))
+define_module_group NibaitoLanguage, SuccessorDSL, PrintingMaths, self.cvo1(probability, from_one), SuccessorDSL.enclg(SuccessorDSL.div(from_one, probability))
 
 ################################################################################################
 #                            French Terms And Idioms That Might Change                         #
 ################################################################################################
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.flaner(a, b), puts "Vous flaner pour #{a} a #{b}."
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.buisaut(a, b), puts "Vous buisaut de #{a} a #{b}."
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.flaner(a, b), puts "Vous flaner pour #{a} a #{b}."
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.buisaut(a, b), puts "Vous buisaut de #{a} a #{b}."
 
 ## To hold onto a rock ledge.
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.entreintiwadano(a, b), puts "Vous entraintiwadano de #{a} a #{b}."
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.entreintiwadano(a, b), puts "Vous entraintiwadano de #{a} a #{b}."
     
 ## Break into a portion of the estate of the Atana's at a specific location.
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.entreintatana(a, b), puts "Vous entraint de #{a} a #{b}."
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.entreintatana(a, b), puts "Vous entraint de #{a} a #{b}."
 
 ## Transfer blood from monster to maid.
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.morsurenekku(a, b), puts "Vous manger ana nekku #{a}, souhaitez-vous transferer a #{b}?"
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.morsurenekku(a, b), puts "Vous manger ana nekku #{a}, souhaitez-vous transferer a #{b}?"
     
 ## Merci kill a specific dying monster.
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.coup_de_grace(a), puts "Vous coupe un coupe de grace sur #{a}."
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.coup_de_grace(a), puts "Vous coupe un coupe de grace sur #{a}."
 
 ## Disarm trap at desired location.
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.busokaijoplege(a, b), puts "Vous busokaiplege un plege #{a} #{b}."
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.busokaijoplege(a, b), puts "Vous busokaiplege un plege #{a} #{b}."
 
 ## Exit current menu and switch to desired menu.
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.viola(a), puts "Viola cette menu #{a}, ouvert #{b}."
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.viola(a), puts "Viola cette menu #{a}, ouvert #{b}."
 
 ## Play example scenes ahead of time to know what wrong paths are without risking MC's life.
-define_module_group NibaitoLanguage, LegacyDSL, FrenchLanguage, self.appel_du_vide(a, b), puts "En cette vide, vous mort en #{a}, par #{b}."
+define_module_group NibaitoLanguage, SuccessorDSL, FrenchLanguage, self.appel_du_vide(a, b), puts "En cette vide, vous mort en #{a}, par #{b}."
 
 ######################################################################################
 #                            Empilation Command Structure                            #
@@ -1502,63 +1372,6 @@ class EmpilationCommandStructure
         f.puts multibytes[index]
 
         index = index + 1
-      end
-
-      f.print "senclg\n"
-      f.print "sccran\n"
-    }
-  end
-
-  ######################################################################################
-  #                                   Identity Management                              #
-  ######################################################################################
-  def self.nom(*phonemes)
-    size_limit = phonemes.size
-    index      = 0
-
-    File.open("scripts/player/player_name.txt", "w") { |f|
-      f.print "sccran\n"
-
-      size_limit.times do
-        current_phoneme = phonemes[index]
-
-        f.puts current_phoneme
-      end
-
-      f.print "senclg\n"
-      f.print "sccran\n"
-    }
-  end
-
-  def self.buttai(*phonemes)
-    size_limit = phonemes.size
-    index      = 0
-
-    File.open("scripts/player/player_what.txt", "w") { |f|
-      f.print "sccran\n"
-
-      size_limit.times do
-        current_phoneme = phonemes[index]
-
-        f.puts current_phoneme
-      end
-
-      f.print "senclg\n"
-      f.print "sccran\n"
-    }
-  end
-
-  def self.temps(*phonemes)
-    size_limit = phonemes.size
-    index      = 0
-
-    File.open("scripts/player/player_when.txt", "w") { |f|
-      f.print "sccran\n"
-
-      size_limit.times do
-        current_phoneme = phonemes[index]
-
-        f.puts current_phoneme
       end
 
       f.print "senclg\n"
@@ -2206,6 +2019,54 @@ def nibaito(statement)
     end
 
     puts total_values.sum
+  elsif statement == "fccran"
+    File.open("data/fstack/fstack.txt", "w") { |f| f.print "\n" }
+  elsif statement == "fenc"
+    old_istack_index = 0
+    old_istack       = File.read_lines("data/istack/istack.txt")
+    old_istack_size  = old_istack.size.to_i
+
+    total_values = [] of Int64
+
+    old_istack_size.times do
+      new_value = old_istack[old_istack_index].strip
+      new_value = new_value.to_i
+
+      total_values = total_values.push(new_value)
+
+      old_istack_index = old_istack_index + 1
+    end
+
+    print LegacyDSL.div(1, total_values.sum)
+
+    a = 1 / total_values.sum
+
+    File.open("data/fstack/fstack.txt", "a") { |f|
+      f.puts a
+    }
+  elsif statement == "fenclg"
+    old_istack_index = 0
+    old_istack       = File.read_lines("data/istack/istack.txt")
+    old_istack_size  = old_istack.size.to_i
+
+    total_values = [] of Int64
+
+    old_istack_size.times do
+      new_value = old_istack[old_istack_index].strip
+      new_value = new_value.to_i
+
+      total_values = total_values.push(new_value)
+
+      old_istack_index = old_istack_index + 1
+    end
+
+    puts LegacyDSL.div(1, total_values.sum)
+
+    a = 1 / total_values.sum
+
+    File.open("data/fstack/fstack.txt", "a") { |f|
+      f.puts a
+    }
   elsif statement == "iccran"
     File.open("data/istack/istack.txt", "w") { |f| print " " }
   elsif statement == "mpx" # mwephexoka, ala phantom stack.
@@ -2278,6 +2139,12 @@ def nibaito(statement)
     elsif statement[0] == ""
     elsif statement[0] == "
 "
+    elsif statement[0] == "(shg" # sangehommage
+      input = statement[1]
+
+      File.open("data/player/player_input/input.txt", "w") { |f|
+        f.puts
+      }
     elsif statement[0] == "(add"
       num1 = statement[1].to_i
 
@@ -2520,19 +2387,208 @@ def nibaito(statement)
         puts "Erreur: Byte count is to small or large."
       end
 
-#    ## Converting To Nibaito
-#    elsif statement[0] == "(ahu" # For channeling actual bytecode automatically.
-      file_name = statement[1]
+    ## Second Generation Predictioneering
+    #elsif statement[0] == "(phonemic"
+    #  current_bytesize = statement[1].to_i
 
-#      first_phoneme = statement[2]
-#      second_phoneme = statement[3]
-#      third_phoneme = statement[4]
-#      fourth_phoneme = statement[5]
-#      fifth_phoneme = statement[6]
-#      sixth_phoneme = statement[7]
-#      seventh_phoneme = statement[8]
+    #  if    current_bytesize == 2
+    #    first_phoneme = 
+    #  elsif current_bytesize == 3
+    #  elsif current_bytesize == 4
+    #  elsif current_bytesize == 5
+    #  elsif current_bytesize == 6
+    #  elsif current_bytesize == 7
+    #  elsif current_bytesize == 8
+    #  elsif current_bytesize == 9
+    #  else
+    #    LegacyDSL.enclg("Erreur: Byte size is to large or small.")
+    #  end
+    elsif statement[0] == "(gfloat"
+      current_bytesize = statement[1].to_i
 
-#      LegacyDSL.ahuzacos("#{first_phoneme} #{second_phoneme} #{third_phoneme} #{fourth_phoneme} #{fifth_phoneme} #{sixth_phoneme} #{seventh_phoneme}", file_name)
+      if    current_bytesize == 1
+        file_name = statement[2]
+
+        first_integer = statement[2].tr ")", ""
+        first_integer = first_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      elsif current_bytesize == 2
+        file_name     = statement[2]
+        first_integer = statement[3].to_i
+
+        second_integer = statement[4].tr ")", ""
+        second_integer = second_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts second_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      elsif current_bytesize == 3
+        file_name      = statement[2]
+        first_integer  = statement[3].to_i
+        second_integer = statement[4].to_i
+
+        third_integer = statement[5].tr ")", ""
+        third_integer = third_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts second_integer
+          f.puts third_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      elsif current_bytesize == 4
+        file_name      = statement[2]
+        first_integer  = statement[3].to_i
+        second_integer = statement[4].to_i
+        third_integer  = statement[5].to_i
+
+        fourth_integer = statement[6].tr ")", ""
+        fourth_integer = fourth_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts second_integer
+          f.puts third_integer
+          f.puts fourth_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      elsif current_bytesize == 5
+        file_name      = statement[2]
+        first_integer  = statement[3].to_i
+        second_integer = statement[4].to_i
+        third_integer  = statement[5].to_i
+        fourth_integer = statement[6].to_i
+
+        fifth_integer = statement[7].tr ")", ""
+        fifth_integer = fifth_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts second_integer
+          f.puts third_integer
+          f.puts fourth_integer
+          f.puts fifth_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      elsif current_bytesize == 6
+        file_name      = statement[2]
+        first_integer  = statement[3].to_i
+        second_integer = statement[4].to_i
+        third_integer  = statement[5].to_i
+        fourth_integer = statement[6].to_i
+        fifth_integer  = statement[7].to_i
+
+        sixth_integer = statement[8].tr ")", ""
+        sixth_integer = sixth_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts second_integer
+          f.puts third_integer
+          f.puts fourth_integer
+          f.puts fifth_integer
+          f.puts sixth_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      elsif current_bytesize == 7
+        file_name      = statement[2]
+        first_integer  = statement[3].to_i
+        second_integer = statement[4].to_i
+        third_integer  = statement[5].to_i
+        fourth_integer = statement[6].to_i
+        fifth_integer  = statement[7].to_i
+        sixth_integer  = statement[8].to_i
+
+        seventh_integer = statement[9].tr ")", ""
+        seventh_integer = seventh_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts second_integer
+          f.puts third_integer
+          f.puts fourth_integer
+          f.puts fifth_integer
+          f.puts sixth_integer
+          f.puts seventh_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      elsif current_bytesize == 8
+        file_name       = statement[2]
+        first_integer   = statement[3].to_i
+        second_integer  = statement[4].to_i
+        third_integer   = statement[5].to_i
+        fourth_integer  = statement[6].to_i
+        fifth_integer   = statement[7].to_i
+        sixth_integer   = statement[8].to_i
+        seventh_integer = statement[9].to_i
+
+        eighth_integer = statement[10].tr ")", ""
+        eighth_integer = eighth_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts second_integer
+          f.puts third_integer
+          f.puts fourth_integer
+          f.puts fifth_integer
+          f.puts sixth_integer
+          f.puts seventh_integer
+          f.puts eighth_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      elsif current_bytesize == 9
+        file_name       = statement[2]
+        first_integer   = statement[3].to_i
+        second_integer  = statement[4].to_i
+        third_integer   = statement[5].to_i
+        fourth_integer  = statement[6].to_i
+        fifth_integer   = statement[7].to_i
+        sixth_integer   = statement[8].to_i
+        seventh_integer = statement[9].to_i
+        eighth_integer  = statement[10].to_i
+
+        nineth_integer = statement[11].tr ")", ""
+        nineth_integer = nineth_integer.to_i
+
+        File.open(file_name, "w") { |f|
+          f.puts "fccran"
+          f.puts first_integer
+          f.puts second_integer
+          f.puts third_integer
+          f.puts fourth_integer
+          f.puts fifth_integer
+          f.puts sixth_integer
+          f.puts seventh_integer
+          f.puts eighth_integer
+          f.puts nineth_integer
+          f.puts "fenclg"
+          f.puts "fccran"
+        }
+      else
+        LegacyDSL.enclg("Erreur: Byte size is to large or small.")
+      end
 
     ## Ahuzacos Logic
     elsif statement[0] == "(nema"
@@ -2658,6 +2714,32 @@ def nibaito(statement)
       second_odds = 1 / (1 - current_probability)
 
       puts "#{current_information} is #{first_odds} in favor and #{second_odds} against."
+    elsif statement[0] == "(cath"
+      symbol      = statement[1]
+      description = statement[2]
+
+      offset = statement[3].tr ")", ""
+      offset = offset.to_f
+
+      if symbol.nil?
+        puts "Error: No Symbol"
+
+        abort
+      end
+
+      if description.nil?
+        puts "Error: No Description"
+
+        abort
+      end
+
+      if offset.nil?
+        puts "Error: No Offset"
+
+        abort
+      end
+
+      LegacyDSL.cath(symbol, description, offset)
 
     ##########################################################################################
     #                             Legacy Machine Learning Features                           #
