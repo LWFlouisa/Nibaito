@@ -21,3 +21,8 @@ Say good morning to Sadako.
 ~~~
 (mpx bonjour_sadako 6 be jne do sfa de ko)
 ~~~
+
+## Larger Project
+This will be part of what will become PASI scripting language.
+
+[Poilu And Samurai Intelingua Lisp](https://github.com/LWFlouisa/Pasi.git)
